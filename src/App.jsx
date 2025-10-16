@@ -174,21 +174,27 @@ function App() {
             🎓
           </div>
           {isInView && (
-            <DotLottieReact
-              dotLottieRefCallback={setDotLottieBulb}
-              src="/Lightbulb.lottie"
+            <div
               style={{
-                top: "-208px",
+                top: "-108px",
                 left: "89%",
                 transform: "rotate(45deg)",
-                position: "relative",
+                position: "absolute",
                 maxWidth: "200px",
               }}
-              onClick={() => {
-                dotLottieBulb?.play();
-                setLightBulbOn(true);
-              }}
-            />
+            >
+              <DotLottieReact
+                dotLottieRefCallback={setDotLottieBulb}
+                src="/Lightbulb.lottie"
+                style={{
+                  width: "200px",
+                }}
+                onClick={() => {
+                  dotLottieBulb?.play();
+                  setLightBulbOn(true);
+                }}
+              />
+            </div>
           )}
         </div>
         <div
